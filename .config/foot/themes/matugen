@@ -5,35 +5,35 @@
 [colors-dark]
 
 # Base Colors
-background=14140c
-foreground=cac7b6
+background=1a1110
+foreground=d8c2be
 
 # Cursor colors (background foreground)
-cursor=1d1d00 cdca75
+cursor=3b0906 ffb4a9
 
 # Selection colors
-selection-foreground=e7e4bf
-selection-background=49482c
+selection-foreground=ffdad5
+selection-background=5d3f3b
 
 # Regular colors (0-7)
-regular0=2b2a22    # black (Surface Container High)
+regular0=322826    # black (Surface Container High)
 regular1=93000a                     # red (Error)
-regular2=cbc8a4                 # green (Secondary - muted slate)
-regular3=264e3f        # yellow (Tertiary Container - muted gold)
-regular4=cdca75                   # blue (Primary)
-regular5=a5d0bc                  # magenta (Tertiary - muted iris)
-regular6=4b4900         # cyan (Primary Container - muted blue)
-regular7=cac7b6        # white (On Surface Variant)
+regular2=e7bdb7                 # green (Secondary - muted slate)
+regular3=574419        # yellow (Tertiary Container - muted gold)
+regular4=ffb4a9                   # blue (Primary)
+regular5=dfc38c                  # magenta (Tertiary - muted iris)
+regular6=73342c         # cyan (Primary Container - muted blue)
+regular7=d8c2be        # white (On Surface Variant)
 
 # Bright colors (8-15)
-bright0=939181                    # bright black (Outline)
+bright0=a08c89                    # bright black (Outline)
 bright1=ffdad6            # bright red (Error Container)
-bright2=cbc8a4        # bright green (Secondary Fixed Dim)
-bright3=a5d0bc         # bright yellow (Tertiary Fixed Dim)
-bright4=cdca75          # bright blue (Primary Fixed Dim)
-bright5=c0ecd7      # bright magenta (On Tertiary Container)
-bright6=eae68e       # bright cyan (On Primary Container)
-bright7=e6e2d5                 # bright white (On Surface)
+bright2=e7bdb7        # bright green (Secondary Fixed Dim)
+bright3=dfc38c         # bright yellow (Tertiary Fixed Dim)
+bright4=ffb4a9          # bright blue (Primary Fixed Dim)
+bright5=fcdfa6      # bright magenta (On Tertiary Container)
+bright6=ffdad5       # bright cyan (On Primary Container)
+bright7=f1dedc                 # bright white (On Surface)
 
 # Flash color (for bell/alerts)
-flash=a5d0bc
+flash=dfc38c

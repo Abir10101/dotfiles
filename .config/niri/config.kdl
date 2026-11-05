@@ -33,6 +33,7 @@ environment {
 spawn-at-startup "~/.local/bin/startaudio.sh"
 spawn-at-startup "dms" "run"
 spawn-at-startup "dcal" "daemon"
+spawn-at-startup "dbus-update-activation-environment" "WAYLAND_DISPLAY" "XDG_CURRENT_DESKTOP"
 
 hotkey-overlay {
     skip-at-startup
@@ -131,3 +132,4 @@ layer-rule {
 
 include "dms/outputs.kdl"
 include "dms/cursor.kdl"
+include "dms/windowrules.kdl"
