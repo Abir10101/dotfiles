@@ -32,7 +32,7 @@
         cmd: am -i "{{item}}"
       loop:
         - bruno
-        - zen-browser
+        - helium
         - localsend
         - bitwarden
         - onlyoffice
