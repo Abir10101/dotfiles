@@ -60,3 +60,8 @@ output_path = '~/.config/btop/themes/matugen.theme'
 [templates.helix]
 input_path = '~/.config/matugen/templates/helix.toml'
 output_path = '~/.config/helix/themes/matugen.toml'
+
+[templates.tmux]
+input_path = '~/.config/matugen/templates/tmux.conf'
+output_path = '~/.config/tmux/colors.conf'
+post_hook = 'tmux source-file -q ~/.config/tmux/colors.conf'

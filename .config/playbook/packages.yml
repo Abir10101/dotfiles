@@ -38,6 +38,7 @@
           - pfetch
           - uv
           - foot
+          - tmux
           - wl-clipboard
           - aria2
           - yazi
