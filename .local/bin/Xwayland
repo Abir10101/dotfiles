@@ -1,0 +1,5 @@
+#!/bin/sh
+# Wrapper picked up by xwayland-satellite (via PATH).
+# VM GPU (VMware SVGA / vmwgfx) + glamor corrupts X11 glyphs -> GTK3 X11 apps
+# (Electron/OnlyOffice file dialogs) show broken/missing text. Disable glamor.
+exec /usr/bin/Xwayland "$@" -glamor off
