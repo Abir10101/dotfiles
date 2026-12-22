@@ -1,5 +1,4 @@
 input {
-    mod-key "Alt"
     keyboard {
         xkb { }
 
