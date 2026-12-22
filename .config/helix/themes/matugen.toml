@@ -1,4 +1,0 @@
-"inherits" = "gruvbox"
-"ui.background" = { }
-"ui.statusline" = { bg = "#271d1c" }
-"ui.cursorline" = { bg = "#271d1c" }

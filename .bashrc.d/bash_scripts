@@ -1,5 +1,6 @@
 eval "$(starship init bash)"
 eval "$(fzf --bash)"
+[ -f "$HOME/.config/fzf/themes/noctalia.sh" ] && source "$HOME/.config/fzf/themes/noctalia.sh"
 export PF_INFO="ascii title os kernel pkgs memory wm shell editor palette"
 export EDITOR="hx"
 export PF_ASCII="void"
