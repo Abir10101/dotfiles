@@ -47,12 +47,9 @@
           - wf-recorder
           - profile-cleaner
           - helix
-          - matugen
           - sxiv
           - xz
-          - dms
-          - dms-greeter
-          - dankcalendar
+          - noctalia
           - amdgpu_top
           - 7zip
           - ffmpeg
@@ -65,6 +62,7 @@
           - mtools
           - simple-mtpfs
           - tree
+          - trash-cli
           - unrar
           - void-repo-nonfree
           - xdg-desktop-portal-gnome
