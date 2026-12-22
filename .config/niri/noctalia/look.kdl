@@ -1,0 +1,41 @@
+// Migrated from DMS generated configs (layout, input, alttab, cursor)
+
+layout {
+    gaps 4
+
+    // transparent workspaces: wallpaper (placed in backdrop) shows in normal view + overview
+    background-color "transparent"
+
+    border {
+        off
+    }
+
+    focus-ring {
+        off
+    }
+}
+
+window-rule {
+    geometry-corner-radius 6
+    clip-to-geometry true
+    tiled-state true
+    draw-border-with-background false
+}
+
+recent-windows {
+    highlight {
+        corner-radius 6
+    }
+}
+
+input {
+    mouse {
+        accel-speed 0.0
+    }
+    touchpad {
+        tap
+        accel-speed 0.0
+        natural-scroll
+        dwt
+    }
+}

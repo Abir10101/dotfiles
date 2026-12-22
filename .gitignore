@@ -14,3 +14,11 @@ bruno/
 .local/bin/clangd
 .local/bin/gcloud
 .local/bin/kops
+
+# noctalia: track settings.toml/state.toml, skip machine-specific + downloaded cache
+.local/state/noctalia/instance.id
+.local/state/noctalia/recently_used.json
+.local/state/noctalia/usage_counts.json
+.local/state/noctalia/plugins/sources/
+.local/state/noctalia/community-palettes/
+.local/state/noctalia/community-templates/

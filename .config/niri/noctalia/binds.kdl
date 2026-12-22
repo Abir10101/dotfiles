@@ -1,0 +1,7 @@
+binds {
+    Mod+D     hotkey-overlay-title="Launcher: Toggle"   { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
+    Mod+P     hotkey-overlay-title="Power Menu: Toggle" { spawn "noctalia" "msg" "panel-toggle" "session"; }
+    Mod+V     hotkey-overlay-title="Clipboard: Toggle"  { spawn "noctalia" "msg" "panel-toggle" "clipboard"; }
+    Mod+Comma hotkey-overlay-title="Settings: Toggle"   { spawn "noctalia" "msg" "settings-toggle"; }
+    Mod+S     hotkey-overlay-title="Audio Output: Switch" { spawn-sh "~/.config/niri/scripts/audioswitch.sh"; }
+}

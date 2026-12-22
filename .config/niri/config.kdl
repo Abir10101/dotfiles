@@ -1,4 +1,5 @@
 input {
+    mod-key "Alt"
     keyboard {
         xkb { }
 
@@ -22,6 +23,12 @@ output "DP-1" {
     position x=1280 y=0
 }
 
+output "Virtual-1" {
+    mode "1920x1080@60.000"
+    scale 1.15
+    position x=0 y=0
+}
+
 environment {
     XDG_SESSION_TYPE "wayland"
     XDG_CURRENT_DESKTOP "niri"
@@ -31,8 +38,7 @@ environment {
 }
 
 spawn-at-startup "~/.local/bin/startaudio.sh"
-spawn-at-startup "dms" "run"
-spawn-at-startup "dcal" "daemon"
+spawn-at-startup "noctalia"
 spawn-at-startup "dbus-update-activation-environment" "WAYLAND_DISPLAY" "XDG_CURRENT_DESKTOP"
 
 hotkey-overlay {
@@ -109,10 +115,9 @@ binds {
     XF86AudioPlay { spawn-sh "playerctl play-pause"; }
 }
 
-// DMS Include Configs
-include "dms/layout.kdl"
-include "dms/binds.kdl"
-include "dms/colors.kdl"
+// Noctalia
+include "noctalia/look.kdl"
+include "noctalia/binds.kdl"
 
 layout {
     default-column-width { proportion 0.7; }
@@ -126,11 +131,8 @@ layout {
 }
 
 layer-rule {
-    match namespace="^quickshell$"
+    match namespace="^noctalia-wallpaper$"
     place-within-backdrop true
 }
 
-include "dms/outputs.kdl"
-include "dms/cursor.kdl"
-include "dms/windowrules.kdl"
-include "dms/input.kdl"
+include "noctalia.kdl"
