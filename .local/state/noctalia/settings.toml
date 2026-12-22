@@ -1,12 +1,23 @@
 config_version = 20
 
 [bar.default]
-end = [ "media", "tray", "notifications", "network", "volume", "cpu", "ram", "control-center", "session" ]
+center = [ "launcher", "clock", "audio_visualizer" ]
+end = [ "tray", "volume", "cpu", "ram", "control-center", "session" ]
 font_family = "Overpass"
-start = [ "launcher", "workspaces" ]
+start = [ "workspaces" ]
 
 [control_center]
+hidden_tabs = [ "audio", "system", "power", "bluetooth", "calendar", "screen-time" ]
 shortcuts = []
+
+    [control_center.calendar]
+    show_events_card = false
+
+    [control_center.media]
+    show_visualizer = false
+
+[location]
+address = "Kolkata, India"
 
 [lockscreen_widgets]
 enabled = false
@@ -109,6 +120,9 @@ directory = "/home/abir101/.local/share/backgrounds"
 
     [wallpaper.monitors.Virtual-1]
     path = "/home/abir101/.local/share/backgrounds/wall20.jpg"
+
+[widget.clock]
+format = "{:%H:%M} - {:%d/%m}"
 
 [widget.media]
 hide_when_no_media = true
