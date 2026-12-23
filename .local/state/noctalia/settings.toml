@@ -4,6 +4,7 @@ config_version = 20
 center = [ "launcher", "clock", "audio_visualizer" ]
 end = [ "tray", "volume", "cpu", "ram", "control-center", "session" ]
 font_family = "Overpass"
+font_weight = 700
 start = [ "workspaces" ]
 
 [brightness]

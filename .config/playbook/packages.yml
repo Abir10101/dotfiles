@@ -8,6 +8,9 @@
       ansible.builtin.package:
         name:
           - niri
+          - elogind
+          - xwayland-satellite
+          - xorg-server-xwayland
           - pavucontrol
           - pipewire
           - btop
